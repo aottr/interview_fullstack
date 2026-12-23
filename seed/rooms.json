@@ -1,0 +1,6 @@
+[
+  { "id": "r1", "name": "Atlas",    "capacity": 4,  "floor": 1, "equipment": ["screen"] },
+  { "id": "r2", "name": "Borealis", "capacity": 8,  "floor": 1, "equipment": ["screen", "whiteboard"] },
+  { "id": "r3", "name": "Cumulus",  "capacity": 12, "floor": 2, "equipment": ["screen", "visio", "whiteboard"] },
+  { "id": "r4", "name": "Delta",    "capacity": 2,  "floor": 2, "equipment": [] }
+]

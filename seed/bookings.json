@@ -1,0 +1,5 @@
+[
+  { "id": "b1", "roomId": "r2", "title": "Sprint planning", "bookedBy": "alice", "start": "2027-01-11T09:00:00Z", "end": "2027-01-11T10:30:00Z" },
+  { "id": "b2", "roomId": "r2", "title": "1:1",             "bookedBy": "bob",   "start": "2027-01-11T11:00:00Z", "end": "2027-01-11T11:30:00Z" },
+  { "id": "b3", "roomId": "r3", "title": "All hands",       "bookedBy": "carol", "start": "2027-01-11T14:00:00Z", "end": "2027-01-11T15:00:00Z" }
+]
