@@ -1,7 +1,7 @@
 # 🇬🇧 Full-Stack Technical Exercise: "RoomBook"
 
-**Total time: 60 minutes**
-**Language and frameworks: TypeScript/React + GoLang / Python (Django) / TypeScript**
+- **Total time: 60 minutes**
+- **Language and frameworks: TypeScript/React + GoLang / Python (Django) / TypeScript**
 
 ## The scenario
 
@@ -88,8 +88,8 @@ Good luck, and feel free to ask questions at any time !
 
 # 🇫🇷 Exercice technique Full-Stack : « RoomBook »
 
-**Durée totale : 60 minutes**
-**Langages et frameworks : TypeScript/React + GoLang / Python (Django) / TypeScript**
+- **Durée totale : 60 minutes**
+- **Langages et frameworks : TypeScript/React + GoLang / Python (Django) / TypeScript**
 
 ## Le contexte
 
