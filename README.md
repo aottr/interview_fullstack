@@ -1,4 +1,4 @@
-# Full-Stack Technical Exercise: "RoomBook"
+# 🇬🇧 Full-Stack Technical Exercise: "RoomBook"
 
 **Total time: 60 minutes**
 **Language and frameworks: TypeScript/React + GoLang / Python (Django) / TypeScript**
@@ -81,3 +81,92 @@ Start building the project: **Order of priority**, so if you run out of time, st
 - How you communicate: think out loud to let us follow your thought process
 
 Good luck, and feel free to ask questions at any time !
+
+---
+
+
+
+# 🇫🇷 Exercice technique Full-Stack : « RoomBook »
+
+**Durée totale : 60 minutes**
+**Langages et frameworks : TypeScript/React + GoLang / Python (Django) / TypeScript**
+
+## Le contexte
+
+Nos bureaux disposent de quelques salles de réunion, et les doubles réservations sont fréquentes.
+On vous demande de **concevoir et commencer à développer** une petite application web interne
+permettant aux collaborateurs de :
+
+1. Consulter la liste des salles de réunion
+2. Consulter les réservations d'une salle
+3. Réserver une salle sur un créneau, **sans chevauchement avec une réservation existante**
+4. *(Optionnel)* Annuler une réservation
+
+Vous ne terminerez pas une application prête pour la production en une heure, et ce n'est pas ce qui est attendu.
+Nous voulons voir **comment vous réfléchissez, comment vous prenez vos décisions et comment vous démarrez**.
+
+## Ce qui est fourni
+
+- `seed/rooms.json` : une liste initiale de salles
+- `seed/bookings.json` : quelques réservations existantes (horaires en UTC, au format ISO 8601)
+
+Utilisez ces fichiers comme vous le souhaitez : en mémoire, pour initialiser une base de données, ou comme données de test.
+Vous n'avez **pas** besoin de gérer l'authentification, le déploiement ou le style. Du HTML simple ou une bibliothèque de composants prête à l'emploi suffit.
+
+Exemples : [DaisyUI](https://daisyui.com/), [Mantine](https://mantine.dev/), [shadcn/ui](https://ui.shadcn.com/)
+
+## Partie 1 : Conception (environ 15 min)
+
+Créez un fichier `DECISIONS.md` à la racine de votre projet et complétez le modèle ci-dessous.
+Restez concis : des listes à puces suffisent. Le *pourquoi* nous intéresse davantage que le *quoi*.
+
+```markdown
+# DÉCISIONS
+
+## Stack
+| Couche     | Choix | Pourquoi (1–2 lignes) | Alternative envisagée |
+|------------|-------|-----------------------|-----------------------|
+| Backend    |       |                       |                       |
+| Frontend   |       |                       |                       |
+| Stockage   |       |                       |                       |
+| Tests      |       |                       |                       |
+| Outillage  |       |                       |                       | (gestionnaire de paquets, linter, monorepo ou non…)
+
+## Architecture
+- Un schéma (liste ou ASCII) des principaux composants et de la façon dont ils communiquent.
+- Structure du projet / des dossiers.
+
+## Modèle de données
+- Entités, champs, types.
+
+## Contrat d'API
+- Endpoints (méthode, chemin, requête, réponse, cas d'erreur).
+
+## Compromis et ce que je ferais avec plus de temps
+- Qu'ai-je volontairement laissé de côté ? Qu'est-ce qui changerait avec 10 000 utilisateurs ?
+```
+
+
+## Partie 2 : Mise en place et code (environ 40 min)
+
+Commencez à construire le projet, **par ordre de priorité**. Si vous manquez de temps, arrêtez-vous là où vous en êtes :
+
+1. **Structure du projet** : le backend et le frontend démarrent et fonctionnent (une commande pour chacun suffit)
+2. **Backend** :
+   -> Quels endpoints sont nécessaires, avec quelle méthode (voir le contrat d'API)
+3. **Au moins un test automatisé** de la règle de chevauchement, pour éviter les doubles réservations
+4. **Frontend** :
+   - Affiche les salles
+   - Un formulaire de réservation qui affiche l'erreur si le créneau est déjà pris
+5. *(Bonus)* Annulation d'une réservation, validation des saisies, Dockerfile ou docker-compose, configuration CI, etc.
+
+## Ce que nous évaluons
+
+- Des décisions techniques claires et justifiées, avec conscience des compromis
+- Une structure cohérente, qu'une autre personne pourrait reprendre
+- Une logique métier correcte (pensez aux cas limites liés aux créneaux horaires)
+- Un code lisible et testé là où c'est important
+- Votre façon de prioriser quand le temps est compté
+- Votre communication : réfléchissez à voix haute pour que nous puissions suivre votre raisonnement
+
+Bonne chance, et n'hésitez pas à poser des questions à tout moment !
